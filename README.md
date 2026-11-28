@@ -1,6 +1,6 @@
 <img width="470.235" height="179.4" alt="isc-full-primary" src="https://github.com/user-attachments/assets/31365569-11bf-427e-ae3e-8d81ca87d765" />
 
-# IFSXX-ES_BrakeLight
+# IFS09-ES_BrakeLight
 
 Embedded firmware for the **[PCB/PURPOSE]** of the IFSXX, developed on XXXXXXXXX with XXXXXXXXX.
 
