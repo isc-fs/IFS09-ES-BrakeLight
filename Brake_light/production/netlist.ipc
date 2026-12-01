@@ -1,0 +1,451 @@
+P  JOB   Brake_Light_09                                                         
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(LED1-B-Pad3)                                         
+P  NNAMEM0001 unconnected-(LED1-G-Pad2)                                         
+P  NNAMEM0002 unconnected-(LED1-Pad5)                                           
+P  NNAMEM0003 unconnected-(LED1-Pad6)                                           
+P  NNAMEM0004 unconnected-(LED1-Pad7)                                           
+P  NNAMEM0005 unconnected-(LED1-W-Pad4)                                         
+P  NNAMEM0006 unconnected-(LED10-B-Pad3)                                        
+P  NNAMEM0007 unconnected-(LED10-G-Pad2)                                        
+P  NNAMEM0008 unconnected-(LED10-Pad5)                                          
+P  NNAMEM0009 unconnected-(LED10-Pad6)                                          
+P  NNAMEM000A unconnected-(LED10-Pad7)                                          
+P  NNAMEM000B unconnected-(LED10-W-Pad4)                                        
+P  NNAMEM000C unconnected-(LED11-B-Pad3)                                        
+P  NNAMEM000D unconnected-(LED11-G-Pad2)                                        
+P  NNAMEM000E unconnected-(LED11-Pad5)                                          
+P  NNAMEM000F unconnected-(LED11-Pad6)                                          
+P  NNAMEM000G unconnected-(LED11-Pad7)                                          
+P  NNAMEM000H unconnected-(LED11-W-Pad4)                                        
+P  NNAMEM000I unconnected-(LED12-B-Pad3)                                        
+P  NNAMEM000J unconnected-(LED12-G-Pad2)                                        
+P  NNAMEM000K unconnected-(LED12-Pad5)                                          
+P  NNAMEM000L unconnected-(LED12-Pad6)                                          
+P  NNAMEM000M unconnected-(LED12-Pad7)                                          
+P  NNAMEM000N unconnected-(LED12-W-Pad4)                                        
+P  NNAMEM000O unconnected-(LED13-B-Pad3)                                        
+P  NNAMEM000P unconnected-(LED13-G-Pad2)                                        
+P  NNAMEM000Q unconnected-(LED13-Pad5)                                          
+P  NNAMEM000R unconnected-(LED13-Pad6)                                          
+P  NNAMEM000S unconnected-(LED13-Pad7)                                          
+P  NNAMEM000T unconnected-(LED13-W-Pad4)                                        
+P  NNAMEM000U unconnected-(LED14-B-Pad3)                                        
+P  NNAMEM000V unconnected-(LED14-G-Pad2)                                        
+P  NNAMEM000W unconnected-(LED14-Pad5)                                          
+P  NNAMEM000X unconnected-(LED14-Pad6)                                          
+P  NNAMEM000Y unconnected-(LED14-Pad7)                                          
+P  NNAMEM000Z unconnected-(LED14-W-Pad4)                                        
+P  NNAMEM0010 unconnected-(LED15-B-Pad3)                                        
+P  NNAMEM0011 unconnected-(LED15-G-Pad2)                                        
+P  NNAMEM0012 unconnected-(LED15-Pad5)                                          
+P  NNAMEM0013 unconnected-(LED15-Pad6)                                          
+P  NNAMEM0014 unconnected-(LED15-Pad7)                                          
+P  NNAMEM0015 unconnected-(LED15-W-Pad4)                                        
+P  NNAMEM0016 unconnected-(LED16-B-Pad3)                                        
+P  NNAMEM0017 unconnected-(LED16-G-Pad2)                                        
+P  NNAMEM0018 unconnected-(LED16-Pad5)                                          
+P  NNAMEM0019 unconnected-(LED16-Pad6)                                          
+P  NNAMEM001A unconnected-(LED16-Pad7)                                          
+P  NNAMEM001B unconnected-(LED16-W-Pad4)                                        
+P  NNAMEM001C unconnected-(LED17-B-Pad3)                                        
+P  NNAMEM001D unconnected-(LED17-G-Pad2)                                        
+P  NNAMEM001E unconnected-(LED17-Pad5)                                          
+P  NNAMEM001F unconnected-(LED17-Pad6)                                          
+P  NNAMEM001G unconnected-(LED17-Pad7)                                          
+P  NNAMEM001H unconnected-(LED17-W-Pad4)                                        
+P  NNAMEM001I unconnected-(LED18-B-Pad3)                                        
+P  NNAMEM001J unconnected-(LED18-G-Pad2)                                        
+P  NNAMEM001K unconnected-(LED18-Pad5)                                          
+P  NNAMEM001L unconnected-(LED18-Pad6)                                          
+P  NNAMEM001M unconnected-(LED18-Pad7)                                          
+P  NNAMEM001N unconnected-(LED18-W-Pad4)                                        
+P  NNAMEM001O unconnected-(LED19-B-Pad3)                                        
+P  NNAMEM001P unconnected-(LED19-G-Pad2)                                        
+P  NNAMEM001Q unconnected-(LED19-Pad5)                                          
+P  NNAMEM001R unconnected-(LED19-Pad6)                                          
+P  NNAMEM001S unconnected-(LED19-Pad7)                                          
+P  NNAMEM001T unconnected-(LED19-W-Pad4)                                        
+P  NNAMEM001U unconnected-(LED2-B-Pad3)                                         
+P  NNAMEM001V unconnected-(LED2-G-Pad2)                                         
+P  NNAMEM001W unconnected-(LED2-Pad5)                                           
+P  NNAMEM001X unconnected-(LED2-Pad6)                                           
+P  NNAMEM001Y unconnected-(LED2-Pad7)                                           
+P  NNAMEM001Z unconnected-(LED2-W-Pad4)                                         
+P  NNAMEM0020 unconnected-(LED20-B-Pad3)                                        
+P  NNAMEM0021 unconnected-(LED20-G-Pad2)                                        
+P  NNAMEM0022 unconnected-(LED20-Pad5)                                          
+P  NNAMEM0023 unconnected-(LED20-Pad6)                                          
+P  NNAMEM0024 unconnected-(LED20-Pad7)                                          
+P  NNAMEM0025 unconnected-(LED20-W-Pad4)                                        
+P  NNAMEM0026 unconnected-(LED21-B-Pad3)                                        
+P  NNAMEM0027 unconnected-(LED21-G-Pad2)                                        
+P  NNAMEM0028 unconnected-(LED21-Pad5)                                          
+P  NNAMEM0029 unconnected-(LED21-Pad6)                                          
+P  NNAMEM002A unconnected-(LED21-Pad7)                                          
+P  NNAMEM002B unconnected-(LED21-W-Pad4)                                        
+P  NNAMEM002C unconnected-(LED22-B-Pad3)                                        
+P  NNAMEM002D unconnected-(LED22-G-Pad2)                                        
+P  NNAMEM002E unconnected-(LED22-Pad5)                                          
+P  NNAMEM002F unconnected-(LED22-Pad6)                                          
+P  NNAMEM002G unconnected-(LED22-Pad7)                                          
+P  NNAMEM002H unconnected-(LED22-W-Pad4)                                        
+P  NNAMEM002I unconnected-(LED23-B-Pad3)                                        
+P  NNAMEM002J unconnected-(LED23-G-Pad2)                                        
+P  NNAMEM002K unconnected-(LED23-Pad5)                                          
+P  NNAMEM002L unconnected-(LED23-Pad6)                                          
+P  NNAMEM002M unconnected-(LED23-Pad7)                                          
+P  NNAMEM002N unconnected-(LED23-W-Pad4)                                        
+P  NNAMEM002O unconnected-(LED24-B-Pad3)                                        
+P  NNAMEM002P unconnected-(LED24-G-Pad2)                                        
+P  NNAMEM002Q unconnected-(LED24-Pad5)                                          
+P  NNAMEM002R unconnected-(LED24-Pad6)                                          
+P  NNAMEM002S unconnected-(LED24-Pad7)                                          
+P  NNAMEM002T unconnected-(LED24-W-Pad4)                                        
+P  NNAMEM002U unconnected-(LED25-B-Pad3)                                        
+P  NNAMEM002V unconnected-(LED25-G-Pad2)                                        
+P  NNAMEM002W unconnected-(LED25-Pad5)                                          
+P  NNAMEM002X unconnected-(LED25-Pad6)                                          
+P  NNAMEM002Y unconnected-(LED25-Pad7)                                          
+P  NNAMEM002Z unconnected-(LED25-W-Pad4)                                        
+P  NNAMEM0030 unconnected-(LED26-B-Pad3)                                        
+P  NNAMEM0031 unconnected-(LED26-G-Pad2)                                        
+P  NNAMEM0032 unconnected-(LED26-Pad5)                                          
+P  NNAMEM0033 unconnected-(LED26-Pad6)                                          
+P  NNAMEM0034 unconnected-(LED26-Pad7)                                          
+P  NNAMEM0035 unconnected-(LED26-W-Pad4)                                        
+P  NNAMEM0036 unconnected-(LED27-B-Pad3)                                        
+P  NNAMEM0037 unconnected-(LED27-G-Pad2)                                        
+P  NNAMEM0038 unconnected-(LED27-Pad5)                                          
+P  NNAMEM0039 unconnected-(LED27-Pad6)                                          
+P  NNAMEM003A unconnected-(LED27-Pad7)                                          
+P  NNAMEM003B unconnected-(LED27-W-Pad4)                                        
+P  NNAMEM003C unconnected-(LED28-B-Pad3)                                        
+P  NNAMEM003D unconnected-(LED28-G-Pad2)                                        
+P  NNAMEM003E unconnected-(LED28-Pad5)                                          
+P  NNAMEM003F unconnected-(LED28-Pad6)                                          
+P  NNAMEM003G unconnected-(LED28-Pad7)                                          
+P  NNAMEM003H unconnected-(LED28-W-Pad4)                                        
+P  NNAMEM003I unconnected-(LED29-B-Pad3)                                        
+P  NNAMEM003J unconnected-(LED29-G-Pad2)                                        
+P  NNAMEM003K unconnected-(LED29-Pad5)                                          
+P  NNAMEM003L unconnected-(LED29-Pad6)                                          
+P  NNAMEM003M unconnected-(LED29-Pad7)                                          
+P  NNAMEM003N unconnected-(LED29-W-Pad4)                                        
+P  NNAMEM003O unconnected-(LED3-B-Pad3)                                         
+P  NNAMEM003P unconnected-(LED3-G-Pad2)                                         
+P  NNAMEM003Q unconnected-(LED3-Pad5)                                           
+P  NNAMEM003R unconnected-(LED3-Pad6)                                           
+P  NNAMEM003S unconnected-(LED3-Pad7)                                           
+P  NNAMEM003T unconnected-(LED3-W-Pad4)                                         
+P  NNAMEM003U unconnected-(LED30-B-Pad3)                                        
+P  NNAMEM003V unconnected-(LED30-G-Pad2)                                        
+P  NNAMEM003W unconnected-(LED30-Pad5)                                          
+P  NNAMEM003X unconnected-(LED30-Pad6)                                          
+P  NNAMEM003Y unconnected-(LED30-Pad7)                                          
+P  NNAMEM003Z unconnected-(LED30-W-Pad4)                                        
+P  NNAMEM0040 unconnected-(LED4-B-Pad3)                                         
+P  NNAMEM0041 unconnected-(LED4-G-Pad2)                                         
+P  NNAMEM0042 unconnected-(LED4-Pad5)                                           
+P  NNAMEM0043 unconnected-(LED4-Pad6)                                           
+P  NNAMEM0044 unconnected-(LED4-Pad7)                                           
+P  NNAMEM0045 unconnected-(LED4-W-Pad4)                                         
+P  NNAMEM0046 unconnected-(LED5-B-Pad3)                                         
+P  NNAMEM0047 unconnected-(LED5-G-Pad2)                                         
+P  NNAMEM0048 unconnected-(LED5-Pad5)                                           
+P  NNAMEM0049 unconnected-(LED5-Pad6)                                           
+P  NNAMEM004A unconnected-(LED5-Pad7)                                           
+P  NNAMEM004B unconnected-(LED5-W-Pad4)                                         
+P  NNAMEM004C unconnected-(LED6-B-Pad3)                                         
+P  NNAMEM004D unconnected-(LED6-G-Pad2)                                         
+P  NNAMEM004E unconnected-(LED6-Pad5)                                           
+P  NNAMEM004F unconnected-(LED6-Pad6)                                           
+P  NNAMEM004G unconnected-(LED6-Pad7)                                           
+P  NNAMEM004H unconnected-(LED6-W-Pad4)                                         
+P  NNAMEM004I unconnected-(LED7-B-Pad3)                                         
+P  NNAMEM004J unconnected-(LED7-G-Pad2)                                         
+P  NNAMEM004K unconnected-(LED7-Pad5)                                           
+P  NNAMEM004L unconnected-(LED7-Pad6)                                           
+P  NNAMEM004M unconnected-(LED7-Pad7)                                           
+P  NNAMEM004N unconnected-(LED7-W-Pad4)                                         
+P  NNAMEM004O unconnected-(LED8-B-Pad3)                                         
+P  NNAMEM004P unconnected-(LED8-G-Pad2)                                         
+P  NNAMEM004Q unconnected-(LED8-Pad5)                                           
+P  NNAMEM004R unconnected-(LED8-Pad6)                                           
+P  NNAMEM004S unconnected-(LED8-Pad7)                                           
+P  NNAMEM004T unconnected-(LED8-W-Pad4)                                         
+P  NNAMEM004U unconnected-(LED9-B-Pad3)                                         
+P  NNAMEM004V unconnected-(LED9-G-Pad2)                                         
+P  NNAMEM004W unconnected-(LED9-Pad5)                                           
+P  NNAMEM004X unconnected-(LED9-Pad6)                                           
+P  NNAMEM004Y unconnected-(LED9-Pad7)                                           
+P  NNAMEM004Z unconnected-(LED9-W-Pad4)                                         
+317+24V             J1    -2    D0402PA00X+027330Y-033041X0598Y0000R090 S0      
+327+24V             C1    -1          A01X+029250Y-033247X1378Y0630R090 S2      
+327+24V             F1    -1          A01X+032677Y-030822X0344Y0374R270 S2      
+327+24V             F2    -1          A01X+032677Y-033775X0344Y0374R270 S2      
+327+24V             F3    -1          A01X+032677Y-036334X0344Y0374R270 S2      
+327/24V             D3    -1          A01X+037057Y-037561X0866Y0472R180 S2      
+327/24V             LED21 -1          A01X+038583Y-035985X0050Y0050R000 S2      
+327/24V_1           D1    -1          A01X+037008Y-031370X0866Y0472R180 S2      
+327/24V_1           LED1  -1          A01X+038583Y-029724X0050Y0050R000 S2      
+327/24V_2           D2    -1          A01X+036998Y-034520X0866Y0472R180 S2      
+327/24V_2           LED11 -1          A01X+040748Y-033032X0050Y0050R000 S2      
+317GND              J1    -1    D0402PA00X+027330Y-034222X0598Y0598R090 S0      
+327GND              C1    -2          A01X+029250Y-035373X1378Y0630R090 S2      
+327GND              LED30 -8          A01X+078672Y-035946X0661Y0354R000 S2      
+327GND              LED20 -8          A01X+080837Y-032993X0661Y0354R000 S2      
+327GND              LED10 -8          A01X+078672Y-029685X0661Y0354R000 S2      
+327M0000            LED1  -3          A01X+038283Y-030524X0050Y0050R000 S2      
+327M0001            LED1  -2          A01X+038283Y-030174X0050Y0050R000 S2      
+327M0002            LED1  -5          A01X+039695Y-031063X0661Y0354R000 S2      
+327M0003            LED1  -6          A01X+039683Y-030574X0050Y0050R000 S2      
+327M0004            LED1  -7          A01X+039683Y-030124X0050Y0050R000 S2      
+327M0005            LED1  -4          A01X+038583Y-031074X0050Y0050R000 S2      
+327M0006            LED10 -3          A01X+077259Y-030524X0050Y0050R000 S2      
+327M0007            LED10 -2          A01X+077259Y-030174X0050Y0050R000 S2      
+327M0008            LED10 -5          A01X+078672Y-031063X0661Y0354R000 S2      
+327M0009            LED10 -6          A01X+078659Y-030574X0050Y0050R000 S2      
+327M000A            LED10 -7          A01X+078659Y-030124X0050Y0050R000 S2      
+327M000B            LED10 -4          A01X+077559Y-031074X0050Y0050R000 S2      
+327M000C            LED11 -3          A01X+040448Y-033832X0050Y0050R000 S2      
+327M000D            LED11 -2          A01X+040448Y-033482X0050Y0050R000 S2      
+327M000E            LED11 -5          A01X+041861Y-034371X0661Y0354R000 S2      
+327M000F            LED11 -6          A01X+041848Y-033882X0050Y0050R000 S2      
+327M000G            LED11 -7          A01X+041848Y-033432X0050Y0050R000 S2      
+327M000H            LED11 -4          A01X+040748Y-034382X0050Y0050R000 S2      
+327M000I            LED12 -3          A01X+044779Y-033832X0050Y0050R000 S2      
+327M000J            LED12 -2          A01X+044779Y-033482X0050Y0050R000 S2      
+327M000K            LED12 -5          A01X+046191Y-034371X0661Y0354R000 S2      
+327M000L            LED12 -6          A01X+046179Y-033882X0050Y0050R000 S2      
+327M000M            LED12 -7          A01X+046179Y-033432X0050Y0050R000 S2      
+327M000N            LED12 -4          A01X+045079Y-034382X0050Y0050R000 S2      
+327M000O            LED13 -3          A01X+049109Y-033871X0050Y0050R000 S2      
+327M000P            LED13 -2          A01X+049109Y-033521X0050Y0050R000 S2      
+327M000Q            LED13 -5          A01X+050522Y-034410X0661Y0354R000 S2      
+327M000R            LED13 -6          A01X+050509Y-033921X0050Y0050R000 S2      
+327M000S            LED13 -7          A01X+050509Y-033471X0050Y0050R000 S2      
+327M000T            LED13 -4          A01X+049409Y-034421X0050Y0050R000 S2      
+327M000U            LED14 -3          A01X+053440Y-033871X0050Y0050R000 S2      
+327M000V            LED14 -2          A01X+053440Y-033521X0050Y0050R000 S2      
+327M000W            LED14 -5          A01X+054853Y-034410X0661Y0354R000 S2      
+327M000X            LED14 -6          A01X+054840Y-033921X0050Y0050R000 S2      
+327M000Y            LED14 -7          A01X+054840Y-033471X0050Y0050R000 S2      
+327M000Z            LED14 -4          A01X+053740Y-034421X0050Y0050R000 S2      
+327M0010            LED15 -3          A01X+057771Y-033871X0050Y0050R000 S2      
+327M0011            LED15 -2          A01X+057771Y-033521X0050Y0050R000 S2      
+327M0012            LED15 -5          A01X+059183Y-034410X0661Y0354R000 S2      
+327M0013            LED15 -6          A01X+059171Y-033921X0050Y0050R000 S2      
+327M0014            LED15 -7          A01X+059171Y-033471X0050Y0050R000 S2      
+327M0015            LED15 -4          A01X+058071Y-034421X0050Y0050R000 S2      
+327M0016            LED16 -3          A01X+062102Y-033832X0050Y0050R000 S2      
+327M0017            LED16 -2          A01X+062102Y-033482X0050Y0050R000 S2      
+327M0018            LED16 -5          A01X+063514Y-034371X0661Y0354R000 S2      
+327M0019            LED16 -6          A01X+063502Y-033882X0050Y0050R000 S2      
+327M001A            LED16 -7          A01X+063502Y-033432X0050Y0050R000 S2      
+327M001B            LED16 -4          A01X+062402Y-034382X0050Y0050R000 S2      
+327M001C            LED17 -3          A01X+066432Y-033832X0050Y0050R000 S2      
+327M001D            LED17 -2          A01X+066432Y-033482X0050Y0050R000 S2      
+327M001E            LED17 -5          A01X+067845Y-034371X0661Y0354R000 S2      
+327M001F            LED17 -6          A01X+067832Y-033882X0050Y0050R000 S2      
+327M001G            LED17 -7          A01X+067832Y-033432X0050Y0050R000 S2      
+327M001H            LED17 -4          A01X+066732Y-034382X0050Y0050R000 S2      
+327M001I            LED18 -3          A01X+070763Y-033832X0050Y0050R000 S2      
+327M001J            LED18 -2          A01X+070763Y-033482X0050Y0050R000 S2      
+327M001K            LED18 -5          A01X+072176Y-034371X0661Y0354R000 S2      
+327M001L            LED18 -6          A01X+072163Y-033882X0050Y0050R000 S2      
+327M001M            LED18 -7          A01X+072163Y-033432X0050Y0050R000 S2      
+327M001N            LED18 -4          A01X+071063Y-034382X0050Y0050R000 S2      
+327M001O            LED19 -3          A01X+075094Y-033871X0050Y0050R000 S2      
+327M001P            LED19 -2          A01X+075094Y-033521X0050Y0050R000 S2      
+327M001Q            LED19 -5          A01X+076506Y-034410X0661Y0354R000 S2      
+327M001R            LED19 -6          A01X+076494Y-033921X0050Y0050R000 S2      
+327M001S            LED19 -7          A01X+076494Y-033471X0050Y0050R000 S2      
+327M001T            LED19 -4          A01X+075394Y-034421X0050Y0050R000 S2      
+327M001U            LED2  -3          A01X+042613Y-030524X0050Y0050R000 S2      
+327M001V            LED2  -2          A01X+042613Y-030174X0050Y0050R000 S2      
+327M001W            LED2  -5          A01X+044026Y-031063X0661Y0354R000 S2      
+327M001X            LED2  -6          A01X+044013Y-030574X0050Y0050R000 S2      
+327M001Y            LED2  -7          A01X+044013Y-030124X0050Y0050R000 S2      
+327M001Z            LED2  -4          A01X+042913Y-031074X0050Y0050R000 S2      
+327M0020            LED20 -3          A01X+079424Y-033832X0050Y0050R000 S2      
+327M0021            LED20 -2          A01X+079424Y-033482X0050Y0050R000 S2      
+327M0022            LED20 -5          A01X+080837Y-034371X0661Y0354R000 S2      
+327M0023            LED20 -6          A01X+080824Y-033882X0050Y0050R000 S2      
+327M0024            LED20 -7          A01X+080824Y-033432X0050Y0050R000 S2      
+327M0025            LED20 -4          A01X+079724Y-034382X0050Y0050R000 S2      
+327M0026            LED21 -3          A01X+038283Y-036785X0050Y0050R000 S2      
+327M0027            LED21 -2          A01X+038283Y-036435X0050Y0050R000 S2      
+327M0028            LED21 -5          A01X+039695Y-037324X0661Y0354R000 S2      
+327M0029            LED21 -6          A01X+039683Y-036835X0050Y0050R000 S2      
+327M002A            LED21 -7          A01X+039683Y-036385X0050Y0050R000 S2      
+327M002B            LED21 -4          A01X+038583Y-037335X0050Y0050R000 S2      
+327M002C            LED22 -3          A01X+042613Y-036824X0050Y0050R000 S2      
+327M002D            LED22 -2          A01X+042613Y-036474X0050Y0050R000 S2      
+327M002E            LED22 -5          A01X+044026Y-037363X0661Y0354R000 S2      
+327M002F            LED22 -6          A01X+044013Y-036874X0050Y0050R000 S2      
+327M002G            LED22 -7          A01X+044013Y-036424X0050Y0050R000 S2      
+327M002H            LED22 -4          A01X+042913Y-037374X0050Y0050R000 S2      
+327M002I            LED23 -3          A01X+046944Y-036785X0050Y0050R000 S2      
+327M002J            LED23 -2          A01X+046944Y-036435X0050Y0050R000 S2      
+327M002K            LED23 -5          A01X+048357Y-037324X0661Y0354R000 S2      
+327M002L            LED23 -6          A01X+048344Y-036835X0050Y0050R000 S2      
+327M002M            LED23 -7          A01X+048344Y-036385X0050Y0050R000 S2      
+327M002N            LED23 -4          A01X+047244Y-037335X0050Y0050R000 S2      
+327M002O            LED24 -3          A01X+051275Y-036785X0050Y0050R000 S2      
+327M002P            LED24 -2          A01X+051275Y-036435X0050Y0050R000 S2      
+327M002Q            LED24 -5          A01X+052687Y-037324X0661Y0354R000 S2      
+327M002R            LED24 -6          A01X+052675Y-036835X0050Y0050R000 S2      
+327M002S            LED24 -7          A01X+052675Y-036385X0050Y0050R000 S2      
+327M002T            LED24 -4          A01X+051575Y-037335X0050Y0050R000 S2      
+327M002U            LED25 -3          A01X+055606Y-036785X0050Y0050R000 S2      
+327M002V            LED25 -2          A01X+055606Y-036435X0050Y0050R000 S2      
+327M002W            LED25 -5          A01X+057018Y-037324X0661Y0354R000 S2      
+327M002X            LED25 -6          A01X+057006Y-036835X0050Y0050R000 S2      
+327M002Y            LED25 -7          A01X+057006Y-036385X0050Y0050R000 S2      
+327M002Z            LED25 -4          A01X+055906Y-037335X0050Y0050R000 S2      
+327M0030            LED26 -3          A01X+059936Y-036785X0050Y0050R000 S2      
+327M0031            LED26 -2          A01X+059936Y-036435X0050Y0050R000 S2      
+327M0032            LED26 -5          A01X+061349Y-037324X0661Y0354R000 S2      
+327M0033            LED26 -6          A01X+061336Y-036835X0050Y0050R000 S2      
+327M0034            LED26 -7          A01X+061336Y-036385X0050Y0050R000 S2      
+327M0035            LED26 -4          A01X+060236Y-037335X0050Y0050R000 S2      
+327M0036            LED27 -3          A01X+064267Y-036785X0050Y0050R000 S2      
+327M0037            LED27 -2          A01X+064267Y-036435X0050Y0050R000 S2      
+327M0038            LED27 -5          A01X+065680Y-037324X0661Y0354R000 S2      
+327M0039            LED27 -6          A01X+065667Y-036835X0050Y0050R000 S2      
+327M003A            LED27 -7          A01X+065667Y-036385X0050Y0050R000 S2      
+327M003B            LED27 -4          A01X+064567Y-037335X0050Y0050R000 S2      
+327M003C            LED28 -3          A01X+068598Y-036785X0050Y0050R000 S2      
+327M003D            LED28 -2          A01X+068598Y-036435X0050Y0050R000 S2      
+327M003E            LED28 -5          A01X+070010Y-037324X0661Y0354R000 S2      
+327M003F            LED28 -6          A01X+069998Y-036835X0050Y0050R000 S2      
+327M003G            LED28 -7          A01X+069998Y-036385X0050Y0050R000 S2      
+327M003H            LED28 -4          A01X+068898Y-037335X0050Y0050R000 S2      
+327M003I            LED29 -3          A01X+072928Y-036785X0050Y0050R000 S2      
+327M003J            LED29 -2          A01X+072928Y-036435X0050Y0050R000 S2      
+327M003K            LED29 -5          A01X+074341Y-037324X0661Y0354R000 S2      
+327M003L            LED29 -6          A01X+074328Y-036835X0050Y0050R000 S2      
+327M003M            LED29 -7          A01X+074328Y-036385X0050Y0050R000 S2      
+327M003N            LED29 -4          A01X+073228Y-037335X0050Y0050R000 S2      
+327M003O            LED3  -3          A01X+046944Y-030485X0050Y0050R000 S2      
+327M003P            LED3  -2          A01X+046944Y-030135X0050Y0050R000 S2      
+327M003Q            LED3  -5          A01X+048357Y-031024X0661Y0354R000 S2      
+327M003R            LED3  -6          A01X+048344Y-030535X0050Y0050R000 S2      
+327M003S            LED3  -7          A01X+048344Y-030085X0050Y0050R000 S2      
+327M003T            LED3  -4          A01X+047244Y-031035X0050Y0050R000 S2      
+327M003U            LED30 -3          A01X+077259Y-036785X0050Y0050R000 S2      
+327M003V            LED30 -2          A01X+077259Y-036435X0050Y0050R000 S2      
+327M003W            LED30 -5          A01X+078672Y-037324X0661Y0354R000 S2      
+327M003X            LED30 -6          A01X+078659Y-036835X0050Y0050R000 S2      
+327M003Y            LED30 -7          A01X+078659Y-036385X0050Y0050R000 S2      
+327M003Z            LED30 -4          A01X+077559Y-037335X0050Y0050R000 S2      
+327M0040            LED4  -3          A01X+051275Y-030524X0050Y0050R000 S2      
+327M0041            LED4  -2          A01X+051275Y-030174X0050Y0050R000 S2      
+327M0042            LED4  -5          A01X+052687Y-031063X0661Y0354R000 S2      
+327M0043            LED4  -6          A01X+052675Y-030574X0050Y0050R000 S2      
+327M0044            LED4  -7          A01X+052675Y-030124X0050Y0050R000 S2      
+327M0045            LED4  -4          A01X+051575Y-031074X0050Y0050R000 S2      
+327M0046            LED5  -3          A01X+055606Y-030524X0050Y0050R000 S2      
+327M0047            LED5  -2          A01X+055606Y-030174X0050Y0050R000 S2      
+327M0048            LED5  -5          A01X+057018Y-031063X0661Y0354R000 S2      
+327M0049            LED5  -6          A01X+057006Y-030574X0050Y0050R000 S2      
+327M004A            LED5  -7          A01X+057006Y-030124X0050Y0050R000 S2      
+327M004B            LED5  -4          A01X+055906Y-031074X0050Y0050R000 S2      
+327M004C            LED6  -3          A01X+059936Y-030524X0050Y0050R000 S2      
+327M004D            LED6  -2          A01X+059936Y-030174X0050Y0050R000 S2      
+327M004E            LED6  -5          A01X+061349Y-031063X0661Y0354R000 S2      
+327M004F            LED6  -6          A01X+061336Y-030574X0050Y0050R000 S2      
+327M004G            LED6  -7          A01X+061336Y-030124X0050Y0050R000 S2      
+327M004H            LED6  -4          A01X+060236Y-031074X0050Y0050R000 S2      
+327M004I            LED7  -3          A01X+064267Y-030524X0050Y0050R000 S2      
+327M004J            LED7  -2          A01X+064267Y-030174X0050Y0050R000 S2      
+327M004K            LED7  -5          A01X+065680Y-031063X0661Y0354R000 S2      
+327M004L            LED7  -6          A01X+065667Y-030574X0050Y0050R000 S2      
+327M004M            LED7  -7          A01X+065667Y-030124X0050Y0050R000 S2      
+327M004N            LED7  -4          A01X+064567Y-031074X0050Y0050R000 S2      
+327M004O            LED8  -3          A01X+068598Y-030524X0050Y0050R000 S2      
+327M004P            LED8  -2          A01X+068598Y-030174X0050Y0050R000 S2      
+327M004Q            LED8  -5          A01X+070010Y-031063X0661Y0354R000 S2      
+327M004R            LED8  -6          A01X+069998Y-030574X0050Y0050R000 S2      
+327M004S            LED8  -7          A01X+069998Y-030124X0050Y0050R000 S2      
+327M004T            LED8  -4          A01X+068898Y-031074X0050Y0050R000 S2      
+327M004U            LED9  -3          A01X+072928Y-030524X0050Y0050R000 S2      
+327M004V            LED9  -2          A01X+072928Y-030174X0050Y0050R000 S2      
+327M004W            LED9  -5          A01X+074341Y-031063X0661Y0354R000 S2      
+327M004X            LED9  -6          A01X+074328Y-030574X0050Y0050R000 S2      
+327M004Y            LED9  -7          A01X+074328Y-030124X0050Y0050R000 S2      
+327M004Z            LED9  -4          A01X+073228Y-031074X0050Y0050R000 S2      
+327N/C              D1    -3          A01X+037008Y-029575X0866Y0472R180 S2      
+367N/C              J1         MD1181UA00X+025629Y-033632X1181Y0000R090 S0      
+317N/C              H2    -1    D1260PA00X+086614Y-030315X2165Y0000R000 S0      
+327N/C              D2    -3          A01X+036998Y-032724X0866Y0472R180 S2      
+317N/C              H3    -1    D1260PA00X+026181Y-037008X2165Y0000R000 S0      
+327N/C              D3    -3          A01X+037057Y-035766X0866Y0472R180 S2      
+317N/C              H4    -1    D1260PA00X+086614Y-037008X2165Y0000R000 S0      
+317N/C              H1    -1    D1260PA00X+026181Y-030315X2165Y0000R000 S0      
+327NET-(D1-A)       D1    -2          A01X+034528Y-030472X2520Y2283R180 S2      
+327NET-(D1-A)       F1    -2          A01X+032677Y-030202X0344Y0374R270 S2      
+327NET-(D2-A)       D2    -2          A01X+034518Y-033622X2520Y2283R180 S2      
+327NET-(D2-A)       F2    -2          A01X+032677Y-033155X0344Y0374R270 S2      
+327NET-(D3-A)       D3    -2          A01X+034577Y-036663X2520Y2283R180 S2      
+327NET-(D3-A)       F3    -2          A01X+032677Y-035714X0344Y0374R270 S2      
+327NET-(LED10-R)    LED9  -8          A01X+074341Y-029685X0661Y0354R000 S2      
+327NET-(LED10-R)    LED10 -1          A01X+077559Y-029724X0050Y0050R000 S2      
+327NET-(LED12-R)    LED12 -1          A01X+045079Y-033032X0050Y0050R000 S2      
+327NET-(LED12-R)    LED11 -8          A01X+041861Y-032993X0661Y0354R000 S2      
+327NET-(LED13-R)    LED13 -1          A01X+049409Y-033071X0050Y0050R000 S2      
+327NET-(LED13-R)    LED12 -8          A01X+046191Y-032993X0661Y0354R000 S2      
+327NET-(LED14-R)    LED13 -8          A01X+050522Y-033032X0661Y0354R000 S2      
+327NET-(LED14-R)    LED14 -1          A01X+053740Y-033071X0050Y0050R000 S2      
+327NET-(LED15-R)    LED14 -8          A01X+054853Y-033032X0661Y0354R000 S2      
+327NET-(LED15-R)    LED15 -1          A01X+058071Y-033071X0050Y0050R000 S2      
+327NET-(LED16-R)    LED16 -1          A01X+062402Y-033032X0050Y0050R000 S2      
+327NET-(LED16-R)    LED15 -8          A01X+059183Y-033032X0661Y0354R000 S2      
+327NET-(LED17-R)    LED16 -8          A01X+063514Y-032993X0661Y0354R000 S2      
+327NET-(LED17-R)    LED17 -1          A01X+066732Y-033032X0050Y0050R000 S2      
+327NET-(LED18-R)    LED18 -1          A01X+071063Y-033032X0050Y0050R000 S2      
+327NET-(LED18-R)    LED17 -8          A01X+067845Y-032993X0661Y0354R000 S2      
+327NET-(LED19-R)    LED18 -8          A01X+072176Y-032993X0661Y0354R000 S2      
+327NET-(LED19-R)    LED19 -1          A01X+075394Y-033071X0050Y0050R000 S2      
+327NET-(LED2-R)     LED2  -1          A01X+042913Y-029724X0050Y0050R000 S2      
+327NET-(LED2-R)     LED1  -8          A01X+039695Y-029685X0661Y0354R000 S2      
+327NET-(LED20-R)    LED19 -8          A01X+076506Y-033032X0661Y0354R000 S2      
+327NET-(LED20-R)    LED20 -1          A01X+079724Y-033032X0050Y0050R000 S2      
+327NET-(LED22-R)    LED22 -1          A01X+042913Y-036024X0050Y0050R000 S2      
+327NET-(LED22-R)    LED21 -8          A01X+039695Y-035946X0661Y0354R000 S2      
+327NET-(LED23-R)    LED23 -1          A01X+047244Y-035985X0050Y0050R000 S2      
+327NET-(LED23-R)    LED22 -8          A01X+044026Y-035985X0661Y0354R000 S2      
+327NET-(LED24-R)    LED23 -8          A01X+048357Y-035946X0661Y0354R000 S2      
+327NET-(LED24-R)    LED24 -1          A01X+051575Y-035985X0050Y0050R000 S2      
+327NET-(LED25-R)    LED25 -1          A01X+055906Y-035985X0050Y0050R000 S2      
+327NET-(LED25-R)    LED24 -8          A01X+052687Y-035946X0661Y0354R000 S2      
+327NET-(LED26-R)    LED25 -8          A01X+057018Y-035946X0661Y0354R000 S2      
+327NET-(LED26-R)    LED26 -1          A01X+060236Y-035985X0050Y0050R000 S2      
+327NET-(LED27-R)    LED27 -1          A01X+064567Y-035985X0050Y0050R000 S2      
+327NET-(LED27-R)    LED26 -8          A01X+061349Y-035946X0661Y0354R000 S2      
+327NET-(LED28-R)    LED28 -1          A01X+068898Y-035985X0050Y0050R000 S2      
+327NET-(LED28-R)    LED27 -8          A01X+065680Y-035946X0661Y0354R000 S2      
+327NET-(LED29-R)    LED28 -8          A01X+070010Y-035946X0661Y0354R000 S2      
+327NET-(LED29-R)    LED29 -1          A01X+073228Y-035985X0050Y0050R000 S2      
+327NET-(LED3-R)     LED2  -8          A01X+044026Y-029685X0661Y0354R000 S2      
+327NET-(LED3-R)     LED3  -1          A01X+047244Y-029685X0050Y0050R000 S2      
+327NET-(LED30-R)    LED29 -8          A01X+074341Y-035946X0661Y0354R000 S2      
+327NET-(LED30-R)    LED30 -1          A01X+077559Y-035985X0050Y0050R000 S2      
+327NET-(LED4-R)     LED3  -8          A01X+048357Y-029646X0661Y0354R000 S2      
+327NET-(LED4-R)     LED4  -1          A01X+051575Y-029724X0050Y0050R000 S2      
+327NET-(LED5-R)     LED5  -1          A01X+055906Y-029724X0050Y0050R000 S2      
+327NET-(LED5-R)     LED4  -8          A01X+052687Y-029685X0661Y0354R000 S2      
+327NET-(LED6-R)     LED5  -8          A01X+057018Y-029685X0661Y0354R000 S2      
+327NET-(LED6-R)     LED6  -1          A01X+060236Y-029724X0050Y0050R000 S2      
+327NET-(LED7-R)     LED6  -8          A01X+061349Y-029685X0661Y0354R000 S2      
+327NET-(LED7-R)     LED7  -1          A01X+064567Y-029724X0050Y0050R000 S2      
+327NET-(LED8-R)     LED8  -1          A01X+068898Y-029724X0050Y0050R000 S2      
+327NET-(LED8-R)     LED7  -8          A01X+065680Y-029685X0661Y0354R000 S2      
+327NET-(LED9-R)     LED8  -8          A01X+070010Y-029685X0661Y0354R000 S2      
+327NET-(LED9-R)     LED9  -1          A01X+073228Y-029724X0050Y0050R000 S2      
+999                                                                             
