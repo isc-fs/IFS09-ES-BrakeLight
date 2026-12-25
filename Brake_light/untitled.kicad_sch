@@ -4,5 +4,1238 @@
 	(generator_version "10.0")
 	(uuid "d41e0627-8a21-483a-93ab-0f2e80082b3e")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "ISC_modulos_pcb:CLQ6B"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LED"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CLQ6B"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "CLQ6B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CLQ6B_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CLQ6B_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "R+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -2.54 -5.08 90)
+					(length 2.54)
+					(name "G+"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "B+"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "W+"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "W-"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "B-"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "G-"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "R-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 180.34 106.68)
+		(uuid "01e89999-a055-45b6-85f1-45ff21119d66")
+	)
+	(no_connect
+		(at 101.6 106.68)
+		(uuid "03414f2c-a989-482f-9eeb-afe92ab5631c")
+	)
+	(no_connect
+		(at 177.8 96.52)
+		(uuid "04ede873-cb78-4981-b423-bbbf7daefa30")
+	)
+	(no_connect
+		(at 78.74 106.68)
+		(uuid "142e3afd-1698-4f93-bd51-c059cc73271a")
+	)
+	(no_connect
+		(at 73.66 106.68)
+		(uuid "19a2e9f1-09ce-43df-b92a-7d1b955c2a7b")
+	)
+	(no_connect
+		(at 73.66 96.52)
+		(uuid "19a5394d-0d4a-4a2c-a2b2-35be46113b17")
+	)
+	(no_connect
+		(at 154.94 106.68)
+		(uuid "1bb7b3fb-598e-42df-aa0b-8ea875aab7f2")
+	)
+	(no_connect
+		(at 205.74 106.68)
+		(uuid "2797b15a-4222-4b03-b8d0-fa5de6ab8f91")
+	)
+	(no_connect
+		(at 48.26 96.52)
+		(uuid "28987967-a5db-4ec1-8b79-6918a3eb5993")
+	)
+	(no_connect
+		(at 124.46 96.52)
+		(uuid "2ba76e83-5963-4ff3-9e8e-bf46c6ea95e6")
+	)
+	(no_connect
+		(at 99.06 106.68)
+		(uuid "3187ea9e-6b71-4d0f-8ca3-99d783c31cc2")
+	)
+	(no_connect
+		(at 200.66 106.68)
+		(uuid "3214b297-9c67-4c0b-9b20-dda940606cb5")
+	)
+	(no_connect
+		(at 149.86 96.52)
+		(uuid "33483dcc-4661-44ba-8715-2dabf59e0013")
+	)
+	(no_connect
+		(at 101.6 96.52)
+		(uuid "37285f85-670f-4964-8afc-cecccf55507a")
+	)
+	(no_connect
+		(at 203.2 106.68)
+		(uuid "430dd2cc-59bc-45c7-946c-124f812f0549")
+	)
+	(no_connect
+		(at 78.74 96.52)
+		(uuid "43c1241d-393e-47cb-a47e-c30c63613402")
+	)
+	(no_connect
+		(at 149.86 106.68)
+		(uuid "51ead009-7cf1-4986-8b50-795b5e9327f5")
+	)
+	(no_connect
+		(at 104.14 106.68)
+		(uuid "61848260-8777-4ec0-a0c0-8efd35b7cd2b")
+	)
+	(no_connect
+		(at 175.26 96.52)
+		(uuid "6e78dd75-cd72-4bfd-bbe4-073062369d41")
+	)
+	(no_connect
+		(at 200.66 96.52)
+		(uuid "711857c8-220d-40c4-b18e-d1f7272cac9b")
+	)
+	(no_connect
+		(at 53.34 96.52)
+		(uuid "7f7fd720-d207-4d86-8735-aedcd3b216ba")
+	)
+	(no_connect
+		(at 104.14 96.52)
+		(uuid "8031c8db-5344-4f34-9177-9747ad2c852f")
+	)
+	(no_connect
+		(at 129.54 96.52)
+		(uuid "8514d40a-38d3-49f6-8400-e89b2efa3e6b")
+	)
+	(no_connect
+		(at 76.2 106.68)
+		(uuid "949f3f7a-73c9-4357-ba6b-8ad004bd8320")
+	)
+	(no_connect
+		(at 177.8 106.68)
+		(uuid "9cf526bc-66b3-4a09-b4b9-dedbafe548a3")
+	)
+	(no_connect
+		(at 203.2 96.52)
+		(uuid "a3695603-91c2-437f-a359-bd157e9d53ba")
+	)
+	(no_connect
+		(at 127 96.52)
+		(uuid "a401de71-fc80-435a-a901-4fdcdd77e190")
+	)
+	(no_connect
+		(at 154.94 96.52)
+		(uuid "aeaefdce-84b4-4fca-b967-0272881f86b2")
+	)
+	(no_connect
+		(at 53.34 106.68)
+		(uuid "ba099967-27a2-4bb1-9b12-7ca21b592482")
+	)
+	(no_connect
+		(at 76.2 96.52)
+		(uuid "c03420c0-c463-43f5-adcb-6e8258712cf8")
+	)
+	(no_connect
+		(at 48.26 106.68)
+		(uuid "c42bbeb6-5cc9-4388-889f-79c7511bdd33")
+	)
+	(no_connect
+		(at 99.06 96.52)
+		(uuid "c5078f84-89b4-4eff-84ec-ca029bfdcb8a")
+	)
+	(no_connect
+		(at 124.46 106.68)
+		(uuid "dc3049d6-59c0-4fef-86b8-bd127b36bef3")
+	)
+	(no_connect
+		(at 127 106.68)
+		(uuid "e0f2fc4b-4ec6-43b1-91ac-5aeef926cf5a")
+	)
+	(no_connect
+		(at 180.34 96.52)
+		(uuid "e3e0216b-b5b6-4860-8bfd-02a4f3538a15")
+	)
+	(no_connect
+		(at 50.8 106.68)
+		(uuid "e65caded-46a4-43e2-9ae3-2b33fed77fe4")
+	)
+	(no_connect
+		(at 205.74 96.52)
+		(uuid "e7a16ef1-8861-4dae-8dcb-46873d64f9fb")
+	)
+	(no_connect
+		(at 129.54 106.68)
+		(uuid "ec7ae6ef-a34e-4201-b21c-668e6dd606c6")
+	)
+	(no_connect
+		(at 152.4 96.52)
+		(uuid "ed1a63a8-2a8c-4497-8113-69e382a7809d")
+	)
+	(no_connect
+		(at 50.8 96.52)
+		(uuid "f15265eb-5f42-4b8f-b35b-85353fc9bfbe")
+	)
+	(no_connect
+		(at 175.26 106.68)
+		(uuid "f4b69fb0-8105-4731-a4c7-cb6bcdf8ecc4")
+	)
+	(no_connect
+		(at 152.4 106.68)
+		(uuid "f51035da-7197-4450-bde9-6ea96938dac9")
+	)
+	(wire
+		(pts
+			(xy 134.62 101.6) (xy 144.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "111bc5ea-77f5-4baa-a9b8-3915fdd95f1b")
+	)
+	(wire
+		(pts
+			(xy 58.42 101.6) (xy 68.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2054bed4-8708-42f4-9ec7-4142b302af47")
+	)
+	(wire
+		(pts
+			(xy 83.82 101.6) (xy 93.98 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d101c07-5dfe-4f1a-b9d3-c938118ab5cb")
+	)
+	(wire
+		(pts
+			(xy 160.02 101.6) (xy 170.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "867c754a-9cba-4f7b-86e7-2127dd02cb0c")
+	)
+	(wire
+		(pts
+			(xy 38.1 101.6) (xy 43.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd518aa-38dd-45fc-a1cd-7a150ee06ab6")
+	)
+	(wire
+		(pts
+			(xy 109.22 101.6) (xy 119.38 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aab301f0-41f6-4c28-8665-e800299f00c2")
+	)
+	(wire
+		(pts
+			(xy 210.82 101.6) (xy 215.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ade74404-3ae5-4976-8815-c13d753b9e71")
+	)
+	(wire
+		(pts
+			(xy 185.42 101.6) (xy 195.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c35361eb-4533-44c1-8623-9456e10602a0")
+	)
+	(hierarchical_label "24V"
+		(shape input)
+		(at 38.1 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b0896bc4-52d1-470b-adfe-55a4c4cab2f1")
+	)
+	(hierarchical_label "LED-"
+		(shape output)
+		(at 215.9 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "efed2742-10c7-44e9-ad6b-4491ab3c860b")
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 177.8 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03c85c16-8005-4269-929b-dae308f82f3e")
+		(property "Reference" "LED6"
+			(at 177.8 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 177.8 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 177.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 177.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 177.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e00fe375-ff9a-41c4-b154-d9365e82891c")
+		)
+		(pin "2"
+			(uuid "bd8f767e-ac4d-441a-a6f0-593892058bea")
+		)
+		(pin "3"
+			(uuid "101d4d10-133b-4164-acf5-d1ee14c1f2e2")
+		)
+		(pin "4"
+			(uuid "f11efaa3-4596-4717-93ae-00d25a67ae08")
+		)
+		(pin "5"
+			(uuid "daa01abf-ae1f-432e-a5b8-575c8c15ace1")
+		)
+		(pin "6"
+			(uuid "2051d9ba-caea-4835-a1b8-3bb80b651c36")
+		)
+		(pin "7"
+			(uuid "0c65c4a4-a0c5-4cda-9e1d-292da1881ab8")
+		)
+		(pin "8"
+			(uuid "268bd9fb-89a6-4406-9140-e8a480bcbdf0")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED6")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED13")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 101.6 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03cebb76-2c45-4a81-af14-12c0b5ee2abc")
+		(property "Reference" "LED3"
+			(at 101.6 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 101.6 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5211db3-191a-41cc-bb24-c7959b13f05b")
+		)
+		(pin "2"
+			(uuid "78d9a46c-ad4c-468d-9c17-5a8f6f06f85b")
+		)
+		(pin "3"
+			(uuid "594fa01d-96d7-4033-a92a-9de90c25bf46")
+		)
+		(pin "4"
+			(uuid "45cbd619-593e-45ad-a0c0-6cade15c1efc")
+		)
+		(pin "5"
+			(uuid "2b483a73-a3c9-4328-8f13-69c56f276498")
+		)
+		(pin "6"
+			(uuid "dda9fe8f-8014-41bd-ae37-4308520e8b94")
+		)
+		(pin "7"
+			(uuid "20311c35-7042-4a45-9323-6437f1095f40")
+		)
+		(pin "8"
+			(uuid "c5839788-429b-42ce-9f1a-5a63aa264acc")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED3")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED10")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 152.4 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6656383d-2372-4852-9328-013d38fef4a3")
+		(property "Reference" "LED5"
+			(at 152.4 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 152.4 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 152.4 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f282fc72-2436-4512-b6da-05fc56713aaf")
+		)
+		(pin "2"
+			(uuid "2fc813ea-edaf-4c4f-967d-0af57115f2d5")
+		)
+		(pin "3"
+			(uuid "7a9848e8-2b3a-423f-830e-d6fcb496b75a")
+		)
+		(pin "4"
+			(uuid "933145c6-ba33-4e20-9304-c7db5549a2fd")
+		)
+		(pin "5"
+			(uuid "77ef1354-a40d-41cf-88ac-bb31c7d80649")
+		)
+		(pin "6"
+			(uuid "819d5367-1966-4817-bbce-51b63df0b2a5")
+		)
+		(pin "7"
+			(uuid "cd3d1834-a63c-4da5-a416-591f3cda53a4")
+		)
+		(pin "8"
+			(uuid "968baef4-206e-4126-b54b-4bb7de09e2d8")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED5")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED12")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 76.2 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7173be85-b49f-46bd-9d00-e0ab10903499")
+		(property "Reference" "LED2"
+			(at 76.2 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 76.2 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0082dfe4-764c-45b7-809f-4756ba82003e")
+		)
+		(pin "2"
+			(uuid "956dfb4e-d9d9-4d77-a2d3-81bc95482304")
+		)
+		(pin "3"
+			(uuid "3f2a7e7d-46f2-4165-b929-c3c576d4fbab")
+		)
+		(pin "4"
+			(uuid "5facf20d-85bc-4df6-939d-f56949236374")
+		)
+		(pin "5"
+			(uuid "b391a3c7-20eb-495d-a7d1-2cae0b762bdd")
+		)
+		(pin "6"
+			(uuid "61938921-7f26-4e23-8659-089e4609344a")
+		)
+		(pin "7"
+			(uuid "1a8a9df7-3763-4efd-b40f-17acac19ba6f")
+		)
+		(pin "8"
+			(uuid "7e5c50f8-d5e5-41e3-95b8-f9758095c27e")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED2")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED9")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 50.8 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8297a45f-5e88-49e5-9f38-0df9068727e3")
+		(property "Reference" "LED1"
+			(at 50.8 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 50.8 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 50.8 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6cb90b58-4f68-4344-87d3-9a3cd8fb657f")
+		)
+		(pin "2"
+			(uuid "af8b5d14-71e8-4ba4-9555-80c3e7966a6e")
+		)
+		(pin "3"
+			(uuid "f09ff13c-aab9-4333-b398-2a545a18d173")
+		)
+		(pin "4"
+			(uuid "b8a03a81-2068-45de-b9f3-0ba7af99fd86")
+		)
+		(pin "5"
+			(uuid "7c076a85-d9e1-4f50-bc8d-b0dad6f42204")
+		)
+		(pin "6"
+			(uuid "fe404e23-4135-40ea-b710-aa5654ebbc1d")
+		)
+		(pin "7"
+			(uuid "32f6e635-2ba2-455d-84ef-4ddbf20df252")
+		)
+		(pin "8"
+			(uuid "e9d71cbe-0499-48f3-bd82-0547768b0b7f")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED1")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED8")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 127 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3564538-0f45-4034-a4c7-db3656607419")
+		(property "Reference" "LED4"
+			(at 127 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 127 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abca5eb4-1d8e-444e-90ac-8eb6dc6fc00b")
+		)
+		(pin "2"
+			(uuid "9790430f-9ea4-4aff-9a13-0ca858158be0")
+		)
+		(pin "3"
+			(uuid "12d90468-1eb4-4faf-a4e7-a34aba0d3e29")
+		)
+		(pin "4"
+			(uuid "815a659a-0336-432c-ae12-883d204de37d")
+		)
+		(pin "5"
+			(uuid "410a9fe5-f962-431b-904d-265b9a82fc4e")
+		)
+		(pin "6"
+			(uuid "f0cf2328-7d40-4d42-8ba7-81777fbbafff")
+		)
+		(pin "7"
+			(uuid "48da09d2-bd4c-4c35-864b-a0effa21aeda")
+		)
+		(pin "8"
+			(uuid "7022d69a-935b-49a2-8a3d-e03a895d110e")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED4")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED11")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISC_modulos_pcb:CLQ6B")
+		(at 203.2 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec7e215e-c78c-440c-86e5-e7f7df15cd5a")
+		(property "Reference" "LED7"
+			(at 203.2 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLQ6B"
+			(at 203.2 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ISC_modulos_pcb:SMT_B7935BB3_WFS"
+			(at 203.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "CLQ6B"
+			(at 203.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cree CLQ6B RGBW LED (Red channel used)"
+			(at 203.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3bfe8ec-df78-48b7-9e33-a59df74203fc")
+		)
+		(pin "2"
+			(uuid "43d8fb1a-75d8-4a33-b566-bfa561f2f0cb")
+		)
+		(pin "3"
+			(uuid "daec5db0-0428-454c-b031-fefbeb3a75f4")
+		)
+		(pin "4"
+			(uuid "7bde1724-38e8-458c-b0a0-1e543cb7c857")
+		)
+		(pin "5"
+			(uuid "919357a2-411b-497d-bada-219904a5602a")
+		)
+		(pin "6"
+			(uuid "43bdd072-4383-43a0-95a0-711606c280bd")
+		)
+		(pin "7"
+			(uuid "6604d571-850c-4ba2-88ae-0a944c45c939")
+		)
+		(pin "8"
+			(uuid "ea4c8016-fc99-4f94-a758-04033b372591")
+		)
+		(instances
+			(project "Brake_Light_09"
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/0040f819-f0c1-4250-8fae-28b6d3126f3a"
+					(reference "LED7")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/39c4187b-7191-4477-82f4-b9c758de2e44"
+					(reference "LED14")
+					(unit 1)
+				)
+				(path "/9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34/c5a38ee0-22e7-4a4f-b324-36e620927185"
+					(reference "LED21")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

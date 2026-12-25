@@ -5,369 +5,6 @@
 	(uuid "9e8297e9-7b7e-4f79-ae2a-c21f4a8b5b34")
 	(paper "A4")
 	(lib_symbols
-		(symbol "ISC_condensadores:CAP_6.3x7.7_100uF_35V"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "100u"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080545012.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized aluminum electrolytic capacitor, 100uF, 35V, 6.3x7.7mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "865080545012"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CAP_6.3x7.7_100uF_35V_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "CAP_6.3x7.7_100uF_35V_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_Current-regulator"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Current-regulator"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.127 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Constant-current diode / current limiting diode / current regulator diode, IEC60747-3:2013"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode constant-current current limit regulator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Current-regulator_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Current-regulator_1_1"
-				(polyline
-					(pts
-						(xy -0.127 0.254) (xy -0.635 0) (xy -0.127 -0.254) (xy -0.127 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.127 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Fuse_Small"
 			(pin_numbers
 				(hide yes)
@@ -521,36 +158,52 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
+		(symbol "ISC_condensadores:CAP_6.3x7.7_100uF_35V"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
-			(in_bom no)
+			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
+			(property "Value" "100u"
+				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865080545012.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -561,7 +214,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Description" "Polarized aluminum electrolytic capacitor, 100uF, 35V, 6.3x7.7mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -572,7 +225,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "MPN" "865080545012"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -583,7 +236,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "mounting hole"
+			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -594,7 +247,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
+			(property "ki_fp_filters" "CP_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -605,16 +258,89 @@
 					)
 				)
 			)
-			(symbol "MountingHole_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
+			(symbol "CAP_6.3x7.7_100uF_35V_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
 					(stroke
-						(width 1.27)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "CAP_6.3x7.7_100uF_35V_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -782,6 +508,233 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ISC_electromecanica:CL6K4-G"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -0.508 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL6K4-G_1_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 180)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 3.81 0 0)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -1226,10 +1179,34 @@
 		(uuid "6592b160-29c6-4f79-8c7a-e54425efebc4")
 	)
 	(junction
+		(at 81.28 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bcc5e78-6312-4f7c-bbed-5d46dc88660c")
+	)
+	(junction
+		(at 81.28 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83e549f1-5149-4764-ba19-72abafdc82d0")
+	)
+	(junction
 		(at 15.24 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a50e3432-d8d0-4bba-bef2-89871ca11a93")
+	)
+	(junction
+		(at 129.54 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb57c4df-6a30-495f-af26-f34c79f92813")
+	)
+	(junction
+		(at 81.28 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d42503af-4721-42f1-b1f1-c329512c8a3d")
 	)
 	(junction
 		(at 15.24 123.19)
@@ -1251,13 +1228,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 73.66) (xy 80.01 73.66)
+			(xy 81.28 97.79) (xy 81.28 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "012c4b72-d5b0-4a00-9f9d-b394fc972096")
+		(uuid "017e6da0-899f-4d0c-bf1e-42cfbd9c05fe")
 	)
 	(wire
 		(pts
@@ -1268,6 +1245,16 @@
 			(type default)
 		)
 		(uuid "040c8d45-31df-45b1-bed7-e4b4f06f66ae")
+	)
+	(wire
+		(pts
+			(xy 110.49 46.99) (xy 116.84 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0af7f7e3-a539-4cf8-a83f-7a0f99d226d7")
 	)
 	(wire
 		(pts
@@ -1291,13 +1278,43 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 97.79) (xy 93.98 97.79)
+			(xy 125.73 34.29) (xy 125.73 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "411e48e4-1d08-4164-a304-6ae4bbc3a347")
+		(uuid "192aa618-4ffa-4e45-bd76-bb8f52792fab")
+	)
+	(wire
+		(pts
+			(xy 81.28 46.99) (xy 81.28 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26fd4ccf-0c9f-4f14-ad74-1b56f36f23ed")
+	)
+	(wire
+		(pts
+			(xy 81.28 86.36) (xy 125.73 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c126d3-646a-40f5-b1a4-0f33b9910e6c")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 129.54 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2cfd5a-a7b3-4f4d-a2fa-5b39290b19c5")
 	)
 	(wire
 		(pts
@@ -1331,6 +1348,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 73.66) (xy 93.98 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c2af93-3713-45de-83ae-be35de2ed3a1")
+	)
+	(wire
+		(pts
 			(xy 15.24 123.19) (xy 15.24 129.54)
 		)
 		(stroke
@@ -1341,13 +1368,33 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 97.79) (xy 80.01 97.79)
+			(xy 81.28 60.96) (xy 125.73 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7aa2c1bd-d777-4726-88ef-1c23f5db2f17")
+		(uuid "73f42991-31dc-45f6-9206-3cd75dc9722b")
+	)
+	(wire
+		(pts
+			(xy 74.93 97.79) (xy 93.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c822658-3bff-488c-829b-07be9c5a0798")
+	)
+	(wire
+		(pts
+			(xy 125.73 60.96) (xy 125.73 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8115c1b5-8913-4bc2-85b0-679d15dff079")
 	)
 	(wire
 		(pts
@@ -1361,16 +1408,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 46.99) (xy 110.49 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8be0bce9-2aca-412c-8267-6b5025b63854")
-	)
-	(wire
-		(pts
 			(xy 58.42 73.66) (xy 58.42 46.99)
 		)
 		(stroke
@@ -1381,23 +1418,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 73.66) (xy 129.54 73.66)
+			(xy 125.73 49.53) (xy 129.54 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98f76a5b-64e0-4ede-b4e6-e0699337a365")
-	)
-	(wire
-		(pts
-			(xy 129.54 73.66) (xy 129.54 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99134019-076c-43c2-a121-489fbcced74c")
+		(uuid "9adbdbe0-3eea-4211-a4fd-bdac52bbf344")
 	)
 	(wire
 		(pts
@@ -1421,6 +1448,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 97.79) (xy 116.84 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb52fee-1f63-4249-aa74-2d3a1e8dd447")
+	)
+	(wire
+		(pts
 			(xy 15.24 135.89) (xy 15.24 143.51)
 		)
 		(stroke
@@ -1431,13 +1468,13 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 73.66) (xy 129.54 73.66)
+			(xy 129.54 73.66) (xy 142.24 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ba2f5bb3-4f34-4c0a-a120-52fdb77b8242")
+		(uuid "b543fb3e-feba-432f-b18c-b04b66952a5b")
 	)
 	(wire
 		(pts
@@ -1461,23 +1498,33 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 46.99) (xy 80.01 46.99)
+			(xy 81.28 73.66) (xy 81.28 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc610e82-dace-4968-8b45-6c8e3e779997")
+		(uuid "bd88b84b-45fa-42b7-a6d1-c794a1649752")
 	)
 	(wire
 		(pts
-			(xy 93.98 73.66) (xy 87.63 73.66)
+			(xy 129.54 100.33) (xy 129.54 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1e8fdf6-e58e-4a8d-bf6a-45966acaf937")
+		(uuid "c3063afc-3e61-44ed-9e88-d6f75792e6d1")
+	)
+	(wire
+		(pts
+			(xy 81.28 34.29) (xy 125.73 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c385f5bd-83cb-4cf6-9769-809b9d3bdb4c")
 	)
 	(wire
 		(pts
@@ -1501,26 +1548,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 46.99) (xy 95.25 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd6fcc86-45cd-47ac-b566-0d4896c1f56a")
-	)
-	(wire
-		(pts
-			(xy 109.22 97.79) (xy 129.54 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d13feea5-4009-4f91-a3d6-641e09aeccd3")
-	)
-	(wire
-		(pts
 			(xy 48.26 73.66) (xy 58.42 73.66)
 		)
 		(stroke
@@ -1528,6 +1555,16 @@
 			(type default)
 		)
 		(uuid "d43c4d2f-3bde-46b8-84a9-ba4d7b030ff3")
+	)
+	(wire
+		(pts
+			(xy 125.73 86.36) (xy 125.73 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a6a1af-d205-4a5e-9590-45b75570242f")
 	)
 	(wire
 		(pts
@@ -1541,6 +1578,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 49.53) (xy 129.54 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbca8271-bc16-4fb6-96a5-d7edd2fb0239")
+	)
+	(wire
+		(pts
 			(xy 15.24 129.54) (xy 24.13 129.54)
 		)
 		(stroke
@@ -1548,6 +1595,16 @@
 			(type default)
 		)
 		(uuid "dc1f31f0-327e-4d4e-b42b-8ba75a4d16fe")
+	)
+	(wire
+		(pts
+			(xy 109.22 73.66) (xy 116.84 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e11d80fd-e2da-40c3-b825-e6d09ddf624e")
 	)
 	(wire
 		(pts
@@ -1571,13 +1628,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 46.99) (xy 129.54 73.66)
+			(xy 74.93 46.99) (xy 95.25 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd681aae-d842-4775-bb3d-be8691500911")
+		(uuid "fec94fde-1c92-48e6-9799-a1a3ed06edd0")
+	)
+	(wire
+		(pts
+			(xy 125.73 100.33) (xy 129.54 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe636c2-a540-472e-85c1-a7aa29fbb439")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -1732,8 +1799,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Current-regulator")
-		(at 83.82 73.66 180)
+		(lib_id "ISC_electromecanica:CL6K4-G")
+		(at 120.65 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1744,7 +1811,7 @@
 		(fields_autoplaced yes)
 		(uuid "29d0282a-d96b-442b-a7ec-a8b48dac07c7")
 		(property "Reference" "D2"
-			(at 83.82 67.31 0)
+			(at 120.65 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1753,8 +1820,8 @@
 				)
 			)
 		)
-		(property "Value" "100ma"
-			(at 83.82 69.85 0)
+		(property "Value" "CL6K4-G"
+			(at 120.65 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1764,7 +1831,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 83.693 73.66 0)
+			(at 120.65 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1774,8 +1841,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 83.82 73.66 0)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/CL6-Data-Sheet-DS20005593C.pdf"
+			(at 120.65 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1785,8 +1852,8 @@
 				)
 			)
 		)
-		(property "Description" "Constant-current diode / current limiting diode / current regulator diode, IEC60747-3:2013"
-			(at 83.82 73.66 0)
+		(property "Description" "100mA Constant Current Linear LED Driver, TO-252"
+			(at 120.65 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1797,10 +1864,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "86ba7f66-e42c-47c9-87e2-5492e5d74db9")
+			(uuid "0f0a0c59-dfd2-4d0a-8c1a-7e2a28882b88")
 		)
 		(pin "2"
-			(uuid "88d6561d-8a07-496b-b15b-9350e56deb88")
+			(uuid "4eb98e78-a4d5-483f-a428-8eec0405b597")
+		)
+		(pin "3"
+			(uuid "ff1f7eca-5658-4464-b447-d65941e27235")
 		)
 		(instances
 			(project "Brake_Light_09"
@@ -1903,8 +1973,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Current-regulator")
-		(at 83.82 46.99 180)
+		(lib_id "ISC_electromecanica:CL6K4-G")
+		(at 120.65 46.99 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1915,7 +1985,7 @@
 		(fields_autoplaced yes)
 		(uuid "33a9ab92-e805-430d-8b72-1209484b48c2")
 		(property "Reference" "D1"
-			(at 83.82 40.64 0)
+			(at 120.65 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1924,8 +1994,8 @@
 				)
 			)
 		)
-		(property "Value" "100ma"
-			(at 83.82 43.18 0)
+		(property "Value" "CL6K4-G"
+			(at 120.65 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1935,7 +2005,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 83.693 46.99 0)
+			(at 120.65 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1945,8 +2015,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 83.82 46.99 0)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/CL6-Data-Sheet-DS20005593C.pdf"
+			(at 120.65 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1956,8 +2026,8 @@
 				)
 			)
 		)
-		(property "Description" "Constant-current diode / current limiting diode / current regulator diode, IEC60747-3:2013"
-			(at 83.82 46.99 0)
+		(property "Description" "100mA Constant Current Linear LED Driver, TO-252"
+			(at 120.65 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1968,10 +2038,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "39713e2a-ee3e-4ea4-b2a4-121df8efd050")
+			(uuid "cda19cf6-1313-431f-a17a-6b84f102366c")
 		)
 		(pin "2"
-			(uuid "36ca555c-d7e0-4503-927e-8dc7e43f202c")
+			(uuid "3b7bc6c3-33f3-49aa-93b7-856321a61a9b")
+		)
+		(pin "3"
+			(uuid "0f756eda-2733-46d1-8751-5a8751baff99")
 		)
 		(instances
 			(project "Brake_Light_09"
@@ -2517,8 +2590,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Current-regulator")
-		(at 83.82 97.79 180)
+		(lib_id "ISC_electromecanica:CL6K4-G")
+		(at 120.65 97.79 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2529,7 +2602,7 @@
 		(fields_autoplaced yes)
 		(uuid "77b58d97-c42b-4c88-875a-c0507113a0d2")
 		(property "Reference" "D3"
-			(at 83.82 91.44 0)
+			(at 120.65 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2538,8 +2611,8 @@
 				)
 			)
 		)
-		(property "Value" "100ma"
-			(at 83.82 93.98 0)
+		(property "Value" "CL6K4-G"
+			(at 120.65 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2549,7 +2622,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 83.693 97.79 0)
+			(at 120.65 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2559,8 +2632,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 83.82 97.79 0)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/CL6-Data-Sheet-DS20005593C.pdf"
+			(at 120.65 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2570,8 +2643,8 @@
 				)
 			)
 		)
-		(property "Description" "Constant-current diode / current limiting diode / current regulator diode, IEC60747-3:2013"
-			(at 83.82 97.79 0)
+		(property "Description" "100mA Constant Current Linear LED Driver, TO-252"
+			(at 120.65 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2582,10 +2655,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "1c0e851f-9112-441b-99ef-34b0d2780aa5")
+			(uuid "f4fa8be4-2c39-441c-aad2-a689c8e4d543")
 		)
 		(pin "2"
-			(uuid "4a48d30b-a302-4a8e-8372-75bc4494c08a")
+			(uuid "3de841a1-4114-44a7-b20d-68639f8a8800")
+		)
+		(pin "3"
+			(uuid "67486957-3fbe-44e3-86a8-fe35013b55f5")
 		)
 		(instances
 			(project "Brake_Light_09"
@@ -3068,7 +3144,7 @@
 		)
 	)
 	(sheet
-		(at 93.98 66.04)
+		(at 93.98 91.44)
 		(size 15.24 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3084,7 +3160,7 @@
 		)
 		(uuid "0040f819-f0c1-4250-8fae-28b6d3126f3a")
 		(property "Sheetname" "LED_CHAIN_2"
-			(at 93.98 65.3284 0)
+			(at 93.98 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3095,7 +3171,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 93.98 80.5946 0)
+			(at 93.98 105.9946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3106,7 +3182,7 @@
 			)
 		)
 		(pin "24V" input
-			(at 93.98 73.66 180)
+			(at 93.98 97.79 180)
 			(uuid "528f7226-d68b-4d18-b6ce-952954c2a8fa")
 			(effects
 				(font
@@ -3115,8 +3191,8 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
-			(at 109.22 73.66 0)
+		(pin "LED-" output
+			(at 109.22 97.79 0)
 			(uuid "c1da7cdf-1956-4a9b-b19f-6b9e46a305a1")
 			(effects
 				(font
@@ -3134,7 +3210,7 @@
 		)
 	)
 	(sheet
-		(at 93.98 90.17)
+		(at 93.98 67.31)
 		(size 15.24 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3150,7 +3226,7 @@
 		)
 		(uuid "39c4187b-7191-4477-82f4-b9c758de2e44")
 		(property "Sheetname" "LED_CHAIN_3"
-			(at 93.98 89.4584 0)
+			(at 93.98 66.5984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3161,7 +3237,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 93.98 104.7246 0)
+			(at 93.98 81.8646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3172,7 +3248,7 @@
 			)
 		)
 		(pin "24V" input
-			(at 93.98 97.79 180)
+			(at 93.98 73.66 180)
 			(uuid "8239488b-763d-438c-ae97-b95fcd47d75d")
 			(effects
 				(font
@@ -3181,8 +3257,8 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
-			(at 109.22 97.79 0)
+		(pin "LED-" output
+			(at 109.22 73.66 0)
 			(uuid "9d22aff7-f0f6-48cf-b707-296412ff4d2e")
 			(effects
 				(font
@@ -3247,7 +3323,7 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
+		(pin "LED-" output
 			(at 110.49 46.99 0)
 			(uuid "f125e782-cffd-479d-9067-d50bc01321a0")
 			(effects
